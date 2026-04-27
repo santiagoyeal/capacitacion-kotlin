@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/app/src/main/java/com/example/aplicationtest/MainActivity.kt">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/app/src/main/java/com/example/aplicationtest/MainActivity.kt" />
+              <option name="updatedContent" value="package com.example.aplicationtest&#10;&#10;import android.os.Bundle&#10;import android.widget.Button&#10;import android.widget.Toast&#10;import androidx.appcompat.app.AppCompatActivity&#10;&#10;class MainActivity : AppCompatActivity() {&#10;    override fun onCreate(savedInstanceState: Bundle?) {&#10;        super.onCreate(savedInstanceState)&#10;        setContentView(R.layout.activity_main)&#10;&#10;        val buttonShowMessage: Button = findViewById(R.id.button_show_message)&#10;        buttonShowMessage.setOnClickListener {&#10;            Toast.makeText(this, &quot;¡Hola, mundo!&quot;, Toast.LENGTH_SHORT).show()&#10;        }&#10;    }&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
